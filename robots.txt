@@ -1,2 +1,3 @@
+# Vape: age-restricted, intentionally noindex (owner decision). Crawling disallowed.
 User-agent: *
 Disallow: /
